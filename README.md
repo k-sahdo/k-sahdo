@@ -1,7 +1,7 @@
 <!-- ░▒▓ K-SAHDO // NEON PROFILE ▓▒░ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d0221,45:ff2a6d,100:05d9e8&text=K.%20SAHDO&fontColor=f5f5f5&fontSize=72&fontAlignY=38&desc=front-end%20developer%20%2F%2F%20night%20city%20build&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="K. Sahdo banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:ff2a6d,50:b026ff,100:05d9e8&text=K.%20SAHDO&fontColor=f5f5f5&fontSize=72&fontAlignY=38&desc=front-end%20developer%20%2F%2F%20night%20city%20build&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="K. Sahdo banner"/>
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=k-sahdo&label=NETRUNNERS%20ONLINE&color=ff2a6d&style=for-the-badge" alt="profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=k-sahdo&label=NETRUNNERS%20ONLINE&color=b026ff&style=for-the-badge" alt="profile views"/>
   <a href="https://github.com/k-sahdo?tab=followers"><img src="https://img.shields.io/github/followers/k-sahdo?label=FOLLOWERS&style=for-the-badge&color=05d9e8&labelColor=0d0221" alt="followers"/></a>
 </p>
 
@@ -43,10 +43,10 @@ const kSahdo = {
 
 <p align="center">
   <a href="https://github.com/k-sahdo/crm-projeto">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=k-sahdo&repo=crm-projeto&theme=radical&hide_border=true&bg_color=0d0221&title_color=ff2a6d&icon_color=05d9e8&text_color=e0e0e0" alt="CRM Rumo"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=k-sahdo&repo=crm-projeto&theme=radical&hide_border=false&border_color=b026ff&bg_color=0d0221&title_color=ff2a6d&icon_color=05d9e8&text_color=e0e0e0" alt="CRM Rumo"/>
   </a>
   <a href="https://github.com/k-sahdo/Landing-page">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=k-sahdo&repo=Landing-page&theme=radical&hide_border=true&bg_color=0d0221&title_color=ff2a6d&icon_color=05d9e8&text_color=e0e0e0" alt="Landing page"/>
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=k-sahdo&repo=Landing-page&theme=radical&hide_border=false&border_color=b026ff&bg_color=0d0221&title_color=ff2a6d&icon_color=05d9e8&text_color=e0e0e0" alt="Landing page"/>
   </a>
 </p>
 
@@ -55,16 +55,16 @@ const kSahdo = {
 ### `> cat /proc/stats`
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=k-sahdo&show_icons=true&theme=radical&hide_border=true&bg_color=0d0221&title_color=ff2a6d&icon_color=05d9e8&text_color=e0e0e0&rank_icon=github" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=k-sahdo&layout=compact&theme=radical&hide_border=true&bg_color=0d0221&title_color=ff2a6d&text_color=e0e0e0" alt="top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=k-sahdo&show_icons=true&theme=radical&hide_border=false&border_color=b026ff&bg_color=0d0221&title_color=ff2a6d&icon_color=05d9e8&text_color=e0e0e0&rank_icon=github" alt="stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=k-sahdo&layout=compact&theme=radical&hide_border=false&border_color=b026ff&bg_color=0d0221&title_color=ff2a6d&text_color=e0e0e0" alt="top languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=k-sahdo&theme=radical&hide_border=true&background=0D0221&ring=FF2A6D&fire=FF2A6D&currStreakNum=05D9E8&sideNums=05D9E8&currStreakLabel=FF2A6D&sideLabels=E0E0E0&dates=8B8B9E" alt="streak"/>
+  <img src="https://streak-stats.demolab.com?user=k-sahdo&theme=radical&hide_border=false&border=B026FF&background=0D0221&ring=B026FF&fire=FF2A6D&currStreakNum=05D9E8&sideNums=05D9E8&currStreakLabel=FF2A6D&sideLabels=E0E0E0&dates=8B8B9E" alt="streak"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=k-sahdo&bg_color=0d0221&color=05d9e8&line=ff2a6d&point=fcee0a&area=true&area_color=ff2a6d&hide_border=true&custom_title=signal%20activity%20%2F%2F%20last%2030%20days" width="100%" alt="activity graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=k-sahdo&bg_color=0d0221&color=05d9e8&line=ff2a6d&point=fcee0a&area=true&area_color=b026ff&hide_border=true&custom_title=signal%20activity%20%2F%2F%20last%2030%20days" width="100%" alt="activity graph"/>
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
@@ -87,5 +87,5 @@ const kSahdo = {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:05d9e8,55:ff2a6d,100:0d0221" width="100%" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:05d9e8,50:b026ff,100:ff2a6d" width="100%" alt="footer"/>
 </p>
